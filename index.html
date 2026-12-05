@@ -828,6 +828,8 @@
             text-align: right;
         }
 
+        .project-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
         @media (max-width: 1024px) {
             .grid-container, .bottom-grid, .projects-grid { grid-template-columns: 1fr; }
             .summary p { width: 100%; }
@@ -880,7 +882,7 @@
             </div>
         
         <a  class="download-btn"
-           href="https://github.com/neetesh-rajpoot-18/My-Resume/raw/refs/heads/main/Neetesh_Rajpoot_DA.pdf"
+           href="https://github.com/neetesh-rajpoot-18/My-Resume/raw/refs/heads/main/Neetesh_Rajpoot_Res_5dec.pdf"
            target="_blank"
           rel="noopener noreferrer">
          <i class="fas fa-download"></i>
@@ -1108,6 +1110,29 @@
                             <ul class="list-items" style="font-size: 12px;">
                                 <li>Analyzed comprehensive Uber trip datasets to uncover ride volume trends, peak hours, and geographical hotspots.</li>
                                 <li>Developed dynamic visual dashboards visualizing key metrics like average fare, trip duration, and demand forecasting.</li>
+                            </ul>
+                            <div class="project-link-hint">
+                                View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+                        </a>
+
+                        <!-- Project 5 -->
+                        <a href="https://github.com/neetesh-rajpoot-18/excel-sales-analytics-dashboard" target="_blank" class="project-card">
+                            <div class="project-image-container">
+                                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80" alt="Excel Sales Analytics Dashboard">
+                            </div>
+                            <div class="project-header">
+                                <i class="fa-solid fa-file-excel" style="font-size: 20px; padding: 8px; border-radius: 6px; color: var(--accent-color); background: var(--icon-bg);"></i>
+                                <div style="width: 100%;">
+                                    <div class="project-header-top">
+                                        <span class="project-title">Excel Sales Analytics Dashboard</span>
+                                    </div>
+                                    <div class="tech-stack">Excel · PivotTables · Slicers · VBA</div>
+                                </div>
+                            </div>
+                            <ul class="list-items" style="font-size: 12px;">
+                                <li>Built an interactive dashboard from 1,200 orders showing revenue, profit, order volume, and profit-margin KPIs.</li>
+                                <li>Created PivotTables, five PivotCharts, and Region, Category, and Year slicers; added a VBA button to refresh the dashboard and export a dated PDF report.</li>
                             </ul>
                             <div class="project-link-hint">
                                 View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
